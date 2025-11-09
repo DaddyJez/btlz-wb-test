@@ -2,5 +2,5 @@ node_modules
 .local
 .env
 dist
-# config
+config
 .DS_Store
